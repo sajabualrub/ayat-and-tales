@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 221ac4e9549e02748bcf558b22d2fc7d, type: 3}
+  m_Name: Prophet_nuh
+  m_EditorClassIdentifier: AyatTales.Content::AyatTales.Content.ProphetDefinition
+  prophetId: nuh
+  displayName:
+    arabic: "\u0646\u0648\u062D"
+    english: Nuh (Noah)
+  honorific:
+    arabic: "\u0639\u0644\u064A\u0647 \u0627\u0644\u0633\u0644\u0627\u0645"
+    english: peace be upon him

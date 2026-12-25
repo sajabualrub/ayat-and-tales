@@ -1,0 +1,14 @@
+{
+  "name": "AyatTales.App",
+  "rootNamespace": "AyatTales.App",
+  "references": ["AyatTales.Core", "AyatTales.Quran", "AyatTales.Content"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

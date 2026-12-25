@@ -1,0 +1,54 @@
+.render-test {
+    flex-grow: 1;
+    background-color: rgb(246, 239, 224);
+}
+
+.render-test__scroll {
+    flex-grow: 1;
+    padding: 24px 32px;
+}
+
+.status--ok,
+.status--error {
+    font-size: 22px;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    color: rgb(255, 255, 255);
+}
+
+.status--ok { background-color: rgb(46, 125, 80); }
+.status--error { background-color: rgb(170, 40, 40); }
+
+.passage {
+    background-color: rgb(255, 251, 242);
+    border-color: rgb(196, 164, 104);
+    border-width: 2px;
+    border-radius: 10px;
+    padding: 16px 24px;
+    margin-bottom: 16px;
+}
+
+.passage__header {
+    font-size: 22px;
+    color: rgb(120, 86, 40);
+    -unity-text-generator: advanced;
+    -unity-font-definition: url("project://database/Assets/_Project/Fonts/AmiriQuran/AmiriQuran%20SDF.asset?fileID=11400000&guid=3d62938beb0ca6443a740c2d0be35169&type=2#AmiriQuran SDF");
+    -unity-text-align: middle-right;
+    margin-bottom: 8px;
+}
+
+.verse {
+    font-size: 40px;
+    color: rgb(30, 30, 30);
+    white-space: normal;
+    -unity-text-generator: advanced;
+    -unity-font-definition: url("project://database/Assets/_Project/Fonts/AmiriQuran/AmiriQuran%20SDF.asset?fileID=11400000&guid=3d62938beb0ca6443a740c2d0be35169&type=2#AmiriQuran SDF");
+    -unity-text-align: middle-right;
+    padding: 6px 0;
+}
+
+.verse--basmala {
+    -unity-text-align: middle-center;
+    color: rgb(120, 86, 40);
+}

@@ -1,0 +1,14 @@
+{
+  "name": "AyatTales.DevTools",
+  "rootNamespace": "AyatTales.DevTools",
+  "references": ["AyatTales.Core", "AyatTales.Quran"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

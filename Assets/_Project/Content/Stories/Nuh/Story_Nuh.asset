@@ -1,0 +1,277 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f887ba43d4151ca44bdb2faa62202e7a, type: 3}
+  m_Name: Story_Nuh
+  m_EditorClassIdentifier: AyatTales.Content::AyatTales.Content.StoryDefinition
+  storyId: nuh
+  title:
+    arabic: "\u0646\u0648\u062D \u0639\u0644\u064A\u0647 \u0627\u0644\u0633\u0644\u0627\u0645
+      \u0648\u0627\u0644\u0633\u0641\u064A\u0646\u0629"
+    english: Nuh (Noah) and the Ark
+  prophet: {fileID: 11400000, guid: 8c6c88afd52c48c45bf7ded7fa60b06e, type: 2}
+  summary:
+    arabic: "\u0623\u0631\u0633\u0644 \u0627\u0644\u0644\u0647 \u0646\u0648\u062D\u0627\u064B
+      \u0639\u0644\u064A\u0647 \u0627\u0644\u0633\u0644\u0627\u0645 \u0625\u0644\u0649
+      \u0642\u0648\u0645\u0647 \u064A\u062F\u0639\u0648\u0647\u0645 \u0625\u0644\u0649
+      \u0639\u0628\u0627\u062F\u0629 \u0627\u0644\u0644\u0647 \u0648\u062D\u062F\u0647\u060C
+      \u0641\u062F\u0639\u0627\u0647\u0645 \u0644\u064A\u0644\u0627\u064B \u0648\u0646\u0647\u0627\u0631\u0627\u064B
+      \u0632\u0645\u0646\u0627\u064B \u0637\u0648\u064A\u0644\u0627\u064B\u060C \u0648\u0644\u0645
+      \u064A\u0624\u0645\u0646 \u0645\u0639\u0647 \u0625\u0644\u0627 \u0642\u0644\u064A\u0644.
+      \u0641\u0623\u0645\u0631\u0647 \u0627\u0644\u0644\u0647 \u0623\u0646 \u064A\u0635\u0646\u0639
+      \u0627\u0644\u0633\u0641\u064A\u0646\u0629\u060C \u0648\u0643\u0627\u0646 \u0642\u0648\u0645\u0647
+      \u064A\u0633\u062E\u0631\u0648\u0646 \u0645\u0646\u0647\u060C \u062B\u0645
+      \u062C\u0627\u0621 \u0627\u0644\u0637\u0648\u0641\u0627\u0646 \u0641\u0623\u0646\u062C\u0649
+      \u0627\u0644\u0644\u0647 \u0646\u0648\u062D\u0627\u064B \u0648\u0645\u0646
+      \u0622\u0645\u0646 \u0645\u0639\u0647 \u0641\u064A \u0627\u0644\u0633\u0641\u064A\u0646\u0629\u060C
+      \u0648\u0623\u063A\u0631\u0642 \u0627\u0644\u0630\u064A\u0646 \u0643\u0630\u0651\u0628\u0648\u0627\u060C
+      \u0648\u0627\u0633\u062A\u0648\u062A \u0627\u0644\u0633\u0641\u064A\u0646\u0629
+      \u0639\u0644\u0649 \u0627\u0644\u062C\u0648\u062F\u064A."
+    english: 'Allah sent Nuh (peace be upon him) to his people, calling them to worship
+      Allah alone. He called them night and day for a very long time, yet only a
+      few believed. Allah commanded him to build the Ark while his people mocked
+      him. Then the flood came: Allah saved Nuh and the believers with him in the
+      Ark, drowned those who denied, and the Ark came to rest on al-Judi.'
+  primarySources:
+  - type: 0
+    verse:
+      surah: 7
+      ayah: 59
+    toAyah: 64
+    citation: 
+  - type: 0
+    verse:
+      surah: 11
+      ayah: 25
+    toAyah: 48
+    citation: 
+  - type: 0
+    verse:
+      surah: 23
+      ayah: 23
+    toAyah: 30
+    citation: 
+  - type: 0
+    verse:
+      surah: 26
+      ayah: 105
+    toAyah: 122
+    citation: 
+  - type: 0
+    verse:
+      surah: 29
+      ayah: 14
+    toAyah: 15
+    citation: 
+  - type: 0
+    verse:
+      surah: 54
+      ayah: 9
+    toAyah: 15
+    citation: 
+  - type: 0
+    verse:
+      surah: 71
+      ayah: 1
+    toAyah: 28
+    citation: 
+  hints:
+  - text:
+      arabic: "\u0646\u0628\u064A\u064C\u0651 \u062F\u0639\u0627 \u0642\u0648\u0645\u0647
+        \u0625\u0644\u0649 \u0639\u0628\u0627\u062F\u0629 \u0627\u0644\u0644\u0647
+        \u0648\u062D\u062F\u0647\u060C \u0648\u062D\u0630\u0651\u0631\u0647\u0645
+        \u0645\u0646 \u0639\u0630\u0627\u0628 \u064A\u0648\u0645 \u0639\u0638\u064A\u0645."
+      english: A Prophet who called his people to worship Allah alone and warned
+        them of the punishment of a tremendous Day.
+    basis: 0
+    sources:
+    - type: 0
+      verse:
+        surah: 7
+        ayah: 59
+      toAyah: 0
+      citation: 
+  - text:
+      arabic: "\u062F\u0639\u0627 \u0642\u0648\u0645\u0647 \u0644\u064A\u0644\u0627\u064B
+        \u0648\u0646\u0647\u0627\u0631\u0627\u064B\u060C \u0648\u0628\u0642\u064A
+        \u0641\u064A\u0647\u0645 \u062A\u0633\u0639\u0645\u0626\u0629 \u0648\u062E\u0645\u0633\u064A\u0646
+        \u0639\u0627\u0645\u0627\u064B."
+      english: He called his people night and day, and remained among them for nine
+        hundred and fifty years.
+    basis: 0
+    sources:
+    - type: 0
+      verse:
+        surah: 71
+        ayah: 5
+      toAyah: 0
+      citation: 
+    - type: 0
+      verse:
+        surah: 29
+        ayah: 14
+      toAyah: 0
+      citation: 
+  - text:
+      arabic: "\u0623\u0645\u0631\u0647 \u0627\u0644\u0644\u0647 \u0623\u0646 \u064A\u0635\u0646\u0639
+        \u0633\u0641\u064A\u0646\u0629\u060C \u0648\u0643\u0627\u0646 \u0642\u0648\u0645\u0647
+        \u064A\u0633\u062E\u0631\u0648\u0646 \u0645\u0646\u0647 \u0643\u0644\u0645\u0627
+        \u0645\u0631\u0651\u0648\u0627 \u0628\u0647."
+      english: Allah commanded him to build a ship, and his people mocked him whenever
+        they passed by.
+    basis: 0
+    sources:
+    - type: 0
+      verse:
+        surah: 11
+        ayah: 37
+      toAyah: 38
+      citation: 
+  - text:
+      arabic: "\u062D\u0645\u0644 \u0641\u064A \u0627\u0644\u0633\u0641\u064A\u0646\u0629
+        \u0645\u0646 \u0643\u0644 \u0632\u0648\u062C\u064A\u0646 \u0627\u062B\u0646\u064A\u0646
+        \u0648\u0645\u0646 \u0622\u0645\u0646 \u0645\u0639\u0647\u060C \u062B\u0645
+        \u062C\u0627\u0621 \u0627\u0644\u0637\u0648\u0641\u0627\u0646."
+      english: He carried in the ship a pair of every kind and those who believed
+        with him, and then the flood came.
+    basis: 0
+    sources:
+    - type: 0
+      verse:
+        surah: 11
+        ayah: 40
+      toAyah: 0
+      citation: 
+    - type: 0
+      verse:
+        surah: 29
+        ayah: 14
+      toAyah: 0
+      citation: 
+  identification:
+    prompt:
+      arabic: "\u0625\u0644\u0649 \u0623\u064A\u0651 \u0646\u0628\u064A\u064D\u0651
+        \u062A\u0639\u0648\u062F \u0647\u0630\u0647 \u0627\u0644\u0642\u0635\u0629\u061F"
+      english: Which Prophet does this story belong to?
+    options:
+    - {fileID: 11400000, guid: 8c6c88afd52c48c45bf7ded7fa60b06e, type: 2}
+    - {fileID: 11400000, guid: 2f59a5abbddab454c8515e8c1feac316, type: 2}
+    - {fileID: 11400000, guid: 71738807e37d6064fa95eeae3d8e3899, type: 2}
+    - {fileID: 11400000, guid: e2ab61f354b829a42b9f34529955b821, type: 2}
+  verseChallenges:
+  - verse:
+      surah: 11
+      ayah: 37
+    hiddenWordIndex: 1
+    distractors:
+    - verse:
+        surah: 2
+        ayah: 125
+      wordIndex: 2
+    - verse:
+        surah: 27
+        ayah: 44
+      wordIndex: 3
+    - verse:
+        surah: 40
+        ayah: 7
+      wordIndex: 2
+    context:
+      arabic: "\u0623\u0645\u0631 \u0627\u0644\u0644\u0647 \u0646\u0648\u062D\u0627\u064B
+        \u0639\u0644\u064A\u0647 \u0627\u0644\u0633\u0644\u0627\u0645 \u0628\u0635\u0646\u0639
+        \u0627\u0644\u0633\u0641\u064A\u0646\u0629."
+      english: Allah commands Nuh (peace be upon him) to build the Ark.
+  - verse:
+      surah: 29
+      ayah: 14
+    hiddenWordIndex: 13
+    distractors:
+    - verse:
+        surah: 11
+        ayah: 67
+      wordIndex: 3
+    - verse:
+        surah: 7
+        ayah: 78
+      wordIndex: 1
+    - verse:
+        surah: 51
+        ayah: 44
+      wordIndex: 5
+    context:
+      arabic: "\u0645\u062F\u0629 \u062F\u0639\u0648\u0629 \u0646\u0648\u062D \u0639\u0644\u064A\u0647
+        \u0627\u0644\u0633\u0644\u0627\u0645 \u0644\u0642\u0648\u0645\u0647\u060C
+        \u0648\u0639\u0627\u0642\u0628\u0629 \u0627\u0644\u0638\u0627\u0644\u0645\u064A\u0646
+        \u0645\u0646\u0647\u0645."
+      english: How long Nuh (peace be upon him) called his people, and the end of
+        the wrongdoers among them.
+  lessons:
+  - text:
+      arabic: "\u0627\u0644\u0635\u0628\u0631 \u0648\u0627\u0644\u062B\u0628\u0627\u062A
+        \u0641\u064A \u0627\u0644\u062F\u0639\u0648\u0629 \u0625\u0644\u0649 \u0627\u0644\u0644\u0647
+        \u0645\u0647\u0645\u0627 \u0637\u0627\u0644 \u0627\u0644\u0632\u0645\u0646."
+      english: Patience and steadfastness in calling to Allah, however long it takes.
+    basis: 3
+    sources:
+    - type: 0
+      verse:
+        surah: 29
+        ayah: 14
+      toAyah: 0
+      citation: 
+    - type: 0
+      verse:
+        surah: 71
+        ayah: 5
+      toAyah: 0
+      citation: 
+  - text:
+      arabic: "\u0627\u0644\u0646\u062C\u0627\u0629 \u0628\u0627\u0644\u0625\u064A\u0645\u0627\u0646
+        \u0648\u0637\u0627\u0639\u0629 \u0623\u0645\u0631 \u0627\u0644\u0644\u0647\u060C
+        \u0644\u0627 \u0628\u0627\u0644\u0642\u0631\u0627\u0628\u0629 \u0648\u0627\u0644\u0646\u0633\u0628."
+      english: Salvation comes through faith and obeying Allah, not through family
+        ties.
+    basis: 3
+    sources:
+    - type: 0
+      verse:
+        surah: 11
+        ayah: 42
+      toAyah: 43
+      citation: 
+    - type: 0
+      verse:
+        surah: 11
+        ayah: 45
+      toAyah: 46
+      citation: 
+  - text:
+      arabic: "\u0623\u0646\u062C\u0649 \u0627\u0644\u0644\u0647 \u0646\u0648\u062D\u0627\u064B
+        \u0648\u0645\u0646 \u0645\u0639\u0647 \u0641\u064A \u0627\u0644\u0633\u0641\u064A\u0646\u0629\u060C
+        \u0648\u062C\u0639\u0644\u0647\u0627 \u0622\u064A\u0629 \u0644\u0644\u0639\u0627\u0644\u0645\u064A\u0646."
+      english: Allah saved Nuh and those with him in the Ark, and made it a sign
+        for all people.
+    basis: 0
+    sources:
+    - type: 0
+      verse:
+        surah: 29
+        ayah: 15
+      toAyah: 0
+      citation: 
+  review:
+    status: 1
+    reviewer: 
+    reviewedOn: 
+    notes: Draft prepared during Phase 1 (2026-11-03). Facts are limited to explicit
+      Quranic statements; every reference and answer word is machine-validated against
+      the verified database. Must be reviewed and approved by a qualified scholar
+      before release.
